@@ -1,0 +1,6 @@
+{
+  "name": "local-business.co.in",
+  "description": "Free lifetime websites for Indian local businesses. Share your Google Business Profile link and get a live, mobile-ready website instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

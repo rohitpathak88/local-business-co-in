@@ -1,0 +1,10 @@
+{
+  "name": "local-business.co.in",
+  "short_name": "local-business",
+  "description": "Free lifetime websites for Indian local businesses from your Google Business Profile link.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1D4ED8",
+  "lang": "en-IN"
+}

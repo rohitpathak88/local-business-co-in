@@ -1,0 +1,8 @@
+name = "local-business-co-in"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "dist"
+
+# Set secrets before deploying to Cloudflare Pages:
+#   npx wrangler pages secret put GEMINI_API_KEY
+# Or add GEMINI_API_KEY under Cloudflare Dashboard -> Pages -> Settings -> Environment Variables.
