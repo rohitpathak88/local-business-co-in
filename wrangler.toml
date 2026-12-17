@@ -1,8 +1,14 @@
 name = "local-business-co-in"
+main = "worker/index.ts"
 compatibility_date = "2026-01-01"
 compatibility_flags = ["nodejs_compat"]
-pages_build_output_dir = "dist"
 
-# Set secrets before deploying to Cloudflare Pages:
-#   npx wrangler pages secret put GEMINI_API_KEY
-# Or add GEMINI_API_KEY under Cloudflare Dashboard -> Pages -> Settings -> Environment Variables.
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+# Set secrets before deploying with `npx wrangler deploy`:
+#   npx wrangler secret put GEMINI_API_KEY
+# Or add GEMINI_API_KEY under Cloudflare Dashboard -> Workers & Pages -> Settings -> Variables and Secrets.
